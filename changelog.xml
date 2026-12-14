@@ -3,6 +3,23 @@
     <changelog>
         <element>pkg_devartelements</element>
         <type>package</type>
+        <version>1.2.11</version>
+        <change>
+            <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
+            <item>Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP</item>
+            <item>GitHub repository renamed to devartgr/devart-elements (update server / download / changelog URLs)</item>
+            <item>Administrator dashboard: GitHub, JED and Demo hub cards with support note</item>
+        </change>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3+</item>
+            <item>Install or update using the full pkg_devartelements package only</item>
+            <item>Recommended update for all DevArt Elements installations</item>
+        </note>
+    </changelog>
+
+    <changelog>
+        <element>pkg_devartelements</element>
+        <type>package</type>
         <version>1.2.10</version>
         <addition>
             <item>Navbar: optional mobile toggle border, optional label, and hamburger icon size/colour controls</item>

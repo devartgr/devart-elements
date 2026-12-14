@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.11 — 2026-12-14
+
+- Relicensed first-party code to GNU GPL version 3 or later (`GPL-3.0-or-later`)
+- Ship the full GPL-3.0 license text in the repository, package ZIP, and every inner extension ZIP
+- GitHub repository renamed to `devartgr/devart-elements` (update server / download / changelog URLs)
+- Administrator dashboard: GitHub, JED and Demo hub cards with support note
+
 ## 1.2.10 (2026-12-09)
 
 ### Added

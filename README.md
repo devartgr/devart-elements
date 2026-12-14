@@ -9,14 +9,20 @@ Reusable content elements for Joomla 6+.
 
 ## Package
 
-Version `1.2.10` contains:
+Version `1.2.11` contains:
 
 - `com_devartelements` — administrator component (source of truth for element records)
 - `mod_devartelements` — frontend module renderer for one published element
 
 Element families: Content Blocks, Navigation, Data, Media, and Pricing.
 
-### Highlights in 1.2.10
+### Highlights in 1.2.11
+
+- Relicensed to `GPL-3.0-or-later` with full GPL-3.0 text in the package and every inner ZIP
+- GitHub repository renamed to `devartgr/devart-elements`
+- Administrator dashboard: GitHub, JED and Demo hub cards with support note
+
+### Also in 1.2.10
 
 - Navbar: optional mobile toggle border, optional Menu label (icon-only), hamburger icon size / colour
 - Branding: font-size settings for Brand name and Tagline (presets + custom rem)
@@ -112,7 +118,7 @@ Element families: Content Blocks, Navigation, Data, Media, and Pricing.
 
 ## Install / Update
 
-1. Install or update `pkg_devartelements_v1.2.10.zip` from [Releases](https://github.com/devartgr/joomla-devart-elements/releases).
+1. Download [`pkg_devartelements_v1.2.11.zip`](https://github.com/devartgr/devart-elements/releases/download/v1.2.11/pkg_devartelements_v1.2.11.zip) (SHA-256 `ffc0286eb18c0ae5f5b88f047b10b10b8dc90e911c0c35de75f93d1fb5f91eb0`).
 2. Or use Joomla’s extension update server (configured in the package manifest).
 
 ## Documentation
@@ -134,4 +140,7 @@ php scripts/build.php
 
 ## License
 
-GNU General Public License version 3 or later.
+GPL-3.0-or-later
+
+> DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.
+> Joomla! is a registered trademark of Open Source Matters, Inc.

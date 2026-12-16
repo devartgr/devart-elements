@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.2.12 (2026-12-16)
+
+### Changed
+- Stage / Collage / Photo / media lightboxes: close button built with DOM APIs (`createElement` / `setAttribute` / `textContent`) instead of `innerHTML` with the close label.
+- Shared `HtmlSanitiser`: import and frontend description echoes use Joomla `safehtml` (same as admin editor save — keeps typical TinyMCE markup such as inline `style` / `h1`); plain strings keep literal `<` / whitespace where needed; article-backed content after `onContentPrepare` still uses the stricter allowlist.
+- Import: `lead_content`, `main_content`, `sub_content`, and `caption` treated as plain text (no longer HTML-filtered).
+- Feature Comparison: Feature / Yes / No language strings; empty value lines preserved (no column shift).
+- Docs: `caching.md` clarifies `onContentPrepare` vs `safehtml` / allowlist under module / FPC / edge cache.
+
+### Requirements
+- Joomla 6.0+
+- PHP 8.3.0+
+
 ## 1.2.11 — 2026-12-14
 
 - Relicensed first-party code to GNU GPL version 3 or later (`GPL-3.0-or-later`)

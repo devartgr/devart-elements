@@ -9,14 +9,21 @@ Reusable content elements for Joomla 6+.
 
 ## Package
 
-Version `1.2.11` contains:
+Version `1.2.12` contains:
 
 - `com_devartelements` — administrator component (source of truth for element records)
 - `mod_devartelements` — frontend module renderer for one published element
 
 Element families: Content Blocks, Navigation, Data, Media, and Pricing.
 
-### Highlights in 1.2.11
+### Highlights in 1.2.12
+
+- Slider / media lightboxes: close controls built with DOM APIs (no `innerHTML` for labels)
+- Shared `HtmlSanitiser`: import and frontend description echoes use Joomla `safehtml` (compatible with typical TinyMCE markup); plain strings keep literal `<` / whitespace
+- Feature Comparison: Feature / Yes / No language strings; empty value lines preserved (no column shift)
+- Docs: accurate note on article `onContentPrepare` vs `safehtml` / allowlist under cache
+
+### Also in 1.2.11
 
 - Relicensed to `GPL-3.0-or-later` with full GPL-3.0 text in the package and every inner ZIP
 - GitHub repository renamed to `devartgr/devart-elements`
@@ -118,7 +125,7 @@ Element families: Content Blocks, Navigation, Data, Media, and Pricing.
 
 ## Install / Update
 
-1. Download [`pkg_devartelements_v1.2.11.zip`](https://github.com/devartgr/devart-elements/releases/download/v1.2.11/pkg_devartelements_v1.2.11.zip) (SHA-256 `ffc0286eb18c0ae5f5b88f047b10b10b8dc90e911c0c35de75f93d1fb5f91eb0`).
+1. Download [`pkg_devartelements_v1.2.12.zip`](https://github.com/devartgr/devart-elements/releases/download/v1.2.12/pkg_devartelements_v1.2.12.zip) (SHA-256 `f9de7be6c51efe740f63f3dac615082a062a55d1708f8384cd6697095451df5a`).
 2. Or use Joomla’s extension update server (configured in the package manifest).
 
 ## Documentation

@@ -3,6 +3,25 @@
     <changelog>
         <element>pkg_devartelements</element>
         <type>package</type>
+        <version>1.2.12</version>
+        <change>
+            <item>Stage / Collage / Photo / media lightboxes build close controls with DOM APIs (no innerHTML for close label)</item>
+            <item>Import and frontend description echoes use Joomla safehtml (same as admin editor save)</item>
+            <item>Import treats lead/main/sub_content and caption as plain text</item>
+            <item>Feature Comparison: language strings for Feature/Yes/No; empty value lines no longer shift columns</item>
+            <item>Document onContentPrepare vs safehtml/allowlist behaviour under module/FPC/edge cache</item>
+        </change>
+        <note>
+            <item>Recommended update for all DevArt Elements installations</item>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+            <item>Always test updates on a staging environment before production deployment</item>
+        </note>
+    </changelog>
+
+
+    <changelog>
+        <element>pkg_devartelements</element>
+        <type>package</type>
         <version>1.2.11</version>
         <change>
             <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
